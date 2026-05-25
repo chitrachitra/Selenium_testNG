@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-18T11:18:14 GMT-05:00" name="Suite" finished-at="2026-05-18T11:18:57 GMT-05:00" duration-ms="42682">
+    <groups>
+    </groups>
+    <test started-at="2026-05-18T11:18:14 GMT-05:00" name="Test" finished-at="2026-05-18T11:18:57 GMT-05:00" duration-ms="42682">
+      <class name="Test.Page">
+        <test-method is-config="true" signature="open()[pri:0, instance:Test.Page@71d44a3]" started-at="2026-05-18T11:18:17 GMT-05:00" name="open" finished-at="2026-05-18T11:18:42 GMT-05:00" duration-ms="24289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="loginpage(java.lang.String,java.lang.String)[pri:0, instance:Test.Page@71d44a3]" started-at="2026-05-18T11:18:42 GMT-05:00" name="loginpage" data-provider="Logindata" finished-at="2026-05-18T11:18:43 GMT-05:00" duration-ms="1573" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginpage -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Test.Page@71d44a3]" started-at="2026-05-18T11:18:43 GMT-05:00" name="quit" finished-at="2026-05-18T11:18:44 GMT-05:00" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+        <test-method is-config="true" signature="open()[pri:0, instance:Test.Page@71d44a3]" started-at="2026-05-18T11:18:44 GMT-05:00" name="open" finished-at="2026-05-18T11:18:53 GMT-05:00" duration-ms="9039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="loginpage(java.lang.String,java.lang.String)[pri:0, instance:Test.Page@71d44a3]" started-at="2026-05-18T11:18:53 GMT-05:00" name="loginpage" data-provider="Logindata" finished-at="2026-05-18T11:18:57 GMT-05:00" duration-ms="4048" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chitra]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chitra123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginpage -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Test.Page@71d44a3]" started-at="2026-05-18T11:18:57 GMT-05:00" name="quit" finished-at="2026-05-18T11:18:57 GMT-05:00" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Test.Page -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
