@@ -8,6 +8,7 @@ import org.testng.annotations.Test;
 import PageModel1.Login;
 
 public class Page extends OpenBrowser {
+	//test
 	
 	
 	@DataProvider(name="Logindata")

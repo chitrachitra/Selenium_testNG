@@ -10,4 +10,5 @@ public interface SleniumBase {
 	void login(String Password,String Username);
 	WebElement element(String type,String Value);
 }
+//test
 	
